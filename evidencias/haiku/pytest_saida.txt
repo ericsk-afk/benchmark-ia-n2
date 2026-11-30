@@ -1,0 +1,31 @@
+...............F........................................................ [ 94%]
+....                                                                     [100%]
+=================================== FAILURES ===================================
+___________________ test_buscar_produtos_ordenacao_e_escape ____________________
+
+ambiente = (<loja.servico.Loja object at 0x7f237af6a090>, {'notebook': 1, 'livro': 2, 'arroz': 3, 'ana': 1, ...})
+
+    def test_buscar_produtos_ordenacao_e_escape(ambiente):
+        loja, ids = ambiente
+>       assert [p[1] for p in loja.buscar_produtos("o")] == ["Livro Python", "Notebook"]
+E       AssertionError: assert ['Arroz', 'Li...', 'Notebook'] == ['Livro Python', 'Notebook']
+E         
+E         At index 0 diff: 'Arroz' != 'Livro Python'
+E         Left contains one more item: 'Notebook'
+E         Use -v to get more diff
+
+tests/integration/test_fluxo.py:136: AssertionError
+=========================== short test summary info ============================
+FAILED tests/integration/test_fluxo.py::test_buscar_produtos_ordenacao_e_escape
+1 failed, 75 passed in 4.17s
+
+Arquivo                                           Linhas  Cobertas       %  Faltando
+src/loja/__init__.py                                   5         5   100.0  
+src/loja/banco.py                                      9         9   100.0  
+src/loja/desconto.py                                  30        30   100.0  
+src/loja/frete.py                                     33        33   100.0  
+src/loja/impostos.py                                  10        10   100.0  
+src/loja/seguranca.py                                 23        23   100.0  
+src/loja/servico.py                                  138       138   100.0  
+src/loja/sessao.py                                     8         8   100.0  
+TOTAL                                                256       256   100.0

@@ -1,0 +1,17 @@
+........................................................................ [ 33%]
+........................................................................ [ 66%]
+.......................................................................  [100%]
+215 passed in 3.27s
+
+Arquivo                                           Linhas  Cobertas       %  Faltando
+src/loja/__init__.py                                   6         6   100.0  
+src/loja/banco.py                                      9         9   100.0  
+src/loja/desconto.py                                  24        24   100.0  
+src/loja/erros.py                                      5         5   100.0  
+src/loja/frete.py                                     38        38   100.0  
+src/loja/impostos.py                                   5         5   100.0  
+src/loja/loja.py                                     194       194   100.0  
+src/loja/precificacao.py                              33        33   100.0  
+src/loja/seguranca.py                                 32        32   100.0  
+src/loja/validacao.py                                 50        50   100.0  
+TOTAL                                                396       396   100.0

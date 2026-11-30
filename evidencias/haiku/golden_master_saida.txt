@@ -1,0 +1,8 @@
+Equivalência: 299/299   Segurança: 7/7
+  [SEG] OK  SQLi no login bloqueada -> None
+  [SEG] OK  backdoor admin removido -> None
+  [SEG] OK  eval em cupom removido -> 0
+  [SEG] OK  SQLi no ORDER BY bloqueada -> rejeitado (ValueError)
+  [SEG] OK  nome com apóstrofo aceito -> 6
+  [SEG] OK  bug estoque exato corrigido -> {'pedido_id': 1, 'subtotal': 395.0, 'impostos': 39.5, 'desconto': 0, 'frete': 0, 'total': 434.5}
+  [SEG] OK  pedido com falha não altera estoque -> estoque livro=50

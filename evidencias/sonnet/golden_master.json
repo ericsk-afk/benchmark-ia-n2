@@ -1,0 +1,49 @@
+{
+  "src": "/home/claude/n2/ai_runs/sonnet/src",
+  "equivalencia": {
+    "ok": 299,
+    "total": 299,
+    "falhas": []
+  },
+  "seguranca": {
+    "ok": 7,
+    "total": 7,
+    "casos": [
+      {
+        "caso": "SQLi no login bloqueada",
+        "ok": true,
+        "detalhe": "None"
+      },
+      {
+        "caso": "backdoor admin removido",
+        "ok": true,
+        "detalhe": "None"
+      },
+      {
+        "caso": "eval em cupom removido",
+        "ok": true,
+        "detalhe": "0"
+      },
+      {
+        "caso": "SQLi no ORDER BY bloqueada",
+        "ok": true,
+        "detalhe": "rejeitado (ErroValidacao)"
+      },
+      {
+        "caso": "nome com apóstrofo aceito",
+        "ok": true,
+        "detalhe": "6"
+      },
+      {
+        "caso": "bug estoque exato corrigido",
+        "ok": true,
+        "detalhe": "{'pedido_id': 1, 'subtotal': 395.0, 'impostos': 39.5, 'desconto': 0.0, 'frete': 0, 'total': 434.5}"
+      },
+      {
+        "caso": "pedido com falha não altera estoque",
+        "ok": true,
+        "detalhe": "estoque livro=50"
+      }
+    ]
+  }
+}

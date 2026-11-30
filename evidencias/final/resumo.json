@@ -1,0 +1,19 @@
+{
+  "alvo": "final",
+  "testes": {
+    "total": 215,
+    "falhas": 0,
+    "erros": 0,
+    "ignorados": 0,
+    "aprovados": 215,
+    "taxa_acerto": 100.0
+  },
+  "cobertura_pct": 100.0,
+  "loc": 475,
+  "cc_max": 7,
+  "cc_media": 2.24,
+  "funcoes_cc_maior_10": 0,
+  "seguranca_ruff": 0,
+  "equivalencia": "299/299",
+  "seguranca_golden": "7/7"
+}

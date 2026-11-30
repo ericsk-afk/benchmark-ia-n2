@@ -1,0 +1,4 @@
+Alvo         Testes  Acerto%   Cob%   LOC  CCmax  CCméd  Seg   Equiv.  SegGM
+haiku       75/76       98.7  100.0   313      7   2.27    0  299/299    7/7
+sonnet     210/210     100.0  100.0   472      7   2.22    1  299/299    7/7
+final      215/215     100.0  100.0   475      7   2.24    0  299/299    7/7

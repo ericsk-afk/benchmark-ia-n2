@@ -1,0 +1,222 @@
+[
+  {
+    "alvo": "/home/claude/n2/ai_runs/sonnet/src/loja",
+    "loc": 472,
+    "funcoes": 41,
+    "cc_max": 7,
+    "cc_media": 2.22,
+    "cc_total": 91,
+    "funcoes_cc_maior_10": 0,
+    "seguranca_total": 1,
+    "seguranca_por_regra": {
+      "S608": 1
+    },
+    "complexidade": [
+      {
+        "funcao": "calcular_frete",
+        "cc": 7,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_desconto_cupom",
+        "cc": 6,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "_executar_pedido",
+        "cc": 6,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_tarifa_do_estado",
+        "cc": 5,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_montar_ordem",
+        "cc": 5,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "validar_sessao",
+        "cc": 4,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "login",
+        "cc": 3,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "processar_pedido",
+        "cc": 3,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "calcular_totais",
+        "cc": 3,
+        "arquivo": "precificacao.py"
+      },
+      {
+        "funcao": "verificar_senha",
+        "cc": 3,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_item",
+        "cc": 3,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "conectar",
+        "cc": 2,
+        "arquivo": "banco.py"
+      },
+      {
+        "funcao": "cadastrar_cliente",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "buscar_produtos",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "criar_sessao",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "encerrar_sessao",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "hash_senha",
+        "cc": 2,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_texto",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_email",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_senha",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_tipo",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_estado",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "_validar_numero",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_estoque",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "aplicar_desconto",
+        "cc": 1,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "calcular_imposto",
+        "cc": 1,
+        "arquivo": "impostos.py"
+      },
+      {
+        "funcao": "_escapar_like",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__init__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "fechar",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__enter__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__exit__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "cadastrar_produto",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "relatorio_vendas",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_hash_token",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "exportar_pedidos_csv",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_derivar",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "_hash_descartavel",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "consumir_tempo_de_verificacao",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_preco",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_peso",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "_inteiro",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      }
+    ]
+  }
+]

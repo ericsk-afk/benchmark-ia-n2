@@ -1,0 +1,81 @@
+[
+  {
+    "alvo": "legacy/loja.py",
+    "loc": 164,
+    "funcoes": 12,
+    "cc_max": 19,
+    "cc_media": 4.42,
+    "cc_total": 53,
+    "funcoes_cc_maior_10": 2,
+    "seguranca_total": 13,
+    "seguranca_por_regra": {
+      "S324": 2,
+      "S608": 8,
+      "S307": 1,
+      "S301": 1,
+      "S605": 1
+    },
+    "complexidade": [
+      {
+        "funcao": "calcular_frete",
+        "cc": 19,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "processar_pedido",
+        "cc": 11,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "aplicar_desconto",
+        "cc": 9,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "relatorio_vendas",
+        "cc": 4,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "login",
+        "cc": 3,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "conectar",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "cadastrar_cliente",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "cadastrar_produto",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "buscar_produtos",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "salvar_sessao",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "carregar_sessao",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "exportar_relatorio",
+        "cc": 1,
+        "arquivo": "loja.py"
+      }
+    ]
+  }
+]
