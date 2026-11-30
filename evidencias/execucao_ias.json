@@ -1,0 +1,6 @@
+{
+  "inicio_utc": "2026-11-30T21:09:26Z",
+  "modo": "subagente com prompt idêntico, geração em passo único (sem executar código)",
+  "haiku":  {"modelo": "Claude Haiku (alias haiku)",  "duracao_s": 241.989, "tokens": 119767, "chamadas_ferramenta": 17},
+  "sonnet": {"modelo": "Claude Sonnet (alias sonnet)", "duracao_s": 288.944, "tokens": 103842, "chamadas_ferramenta": 22}
+}
