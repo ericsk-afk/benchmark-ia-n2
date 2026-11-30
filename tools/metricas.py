@@ -19,7 +19,7 @@ RE_CC = re.compile(r"`(?P<nome>[^`]+)` is too complex \((?P<cc>\d+) > 0\)")
 
 
 def ruff(alvo: str, regras: str) -> list[dict]:
-    cmd = ["ruff", "check", alvo, "--no-cache", "--select", regras, "--output-format", "json",
+    cmd = ["ruff", "check", alvo, "--no-cache", "--isolated", "--select", regras, "--output-format", "json",
            "--config", "lint.mccabe.max-complexity = 0"]
     saida = subprocess.run(cmd, capture_output=True, text=True, check=False).stdout  # noqa: S603
     return json.loads(saida or "[]")

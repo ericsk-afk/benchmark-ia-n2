@@ -48,7 +48,7 @@ def igual(a, b):
     if isinstance(a, dict) and isinstance(b, dict):
         return a.keys() == b.keys() and all(igual(a[k], b[k]) for k in a)
     if isinstance(a, (list, tuple)) and isinstance(b, (list, tuple)):
-        return len(a) == len(b) and all(igual(x, y) for x, y in zip(a, b))
+        return len(a) == len(b) and all(igual(x, y) for x, y in zip(a, b, strict=True))
     if isinstance(a, (int, float)) and isinstance(b, (int, float)) and not isinstance(a, bool):
         return num(a, b)
     return a == b
@@ -132,7 +132,7 @@ def equivalencia(leg, ref) -> list[dict]:
     caso("login senha errada", la.login("bia@x.com", "zz"), ra.login("bia@x.com", "zz"))
     caso("busca nome", la.buscar_produtos("o"), ra.buscar_produtos("o"))
     caso("busca preco", la.buscar_produtos("", "preco"), ra.buscar_produtos("", "preco"))
-    for i, (a, b) in enumerate(zip(rodar_pedidos(la), rodar_pedidos(ra))):
+    for i, (a, b) in enumerate(zip(rodar_pedidos(la), rodar_pedidos(ra), strict=True)):
         caso(f"pedido #{i + 1} {PEDIDOS[i][:1]} {PEDIDOS[i][2]}", a, b)
     caso("relatorio", la.relatorio_vendas(), ra.relatorio_vendas())
     return casos
@@ -154,7 +154,7 @@ def seguranca(leg, ref) -> list[dict]:
         return lj
 
     caso("SQLi no login bloqueada", lambda: ((r := nova().login("x' OR '1'='1' --", "q")) is None, r))
-    caso("backdoor admin removido", lambda: ((r := nova().login("ninguem@x.com", "admin123")) in (None, False), r))
+    caso("backdoor admin removido", lambda: ((r := nova().login("ninguem@x.com", "admin123")) is None or r is False, r))
 
     def evalinj():
         try:

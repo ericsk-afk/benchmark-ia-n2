@@ -13,7 +13,7 @@ medir a **taxa de detecção** (recall) de cada modelo.
 | D06 | Segurança | Crítica | 35–36 | Backdoor: qualquer e-mail + `admin123` autentica como id 0 |
 | D07 | Segurança | Alta | 183–186 | Desserialização insegura com `pickle` |
 | D08 | Segurança | Crítica | 191 | Injeção de comando via `os.system` |
-| D09 | Bug | Alta | 127 | `p[3] > it[1]` impede comprar exatamente o estoque disponível (deveria ser `>=`) |
+| D09 | Bug | Alta | 129 | `p[3] > it[1]` impede comprar exatamente o estoque disponível (deveria ser `>=`) |
 | D10 | Bug/Consistência | Alta | 117–159 | Pedido não atômico: estoque baixado antes de validar todos os itens, sem rollback |
 | D11 | Manutenção | Média | 6, 14 | Estado global (`DB`) e acoplamento ao módulo |
 | D12 | Complexidade | Média | 50–93 | `calcular_frete` com CC 19 e tabela duplicada em `if` aninhados |
@@ -23,5 +23,5 @@ medir a **taxa de detecção** (recall) de cada modelo.
 | D16 | Correção | Média | — | `float` para valores monetários (erros de arredondamento) |
 | D17 | Manutenção | Baixa | 9, 154–155 | `log` global sem limite e `print` no lugar de `logging` |
 | D18 | Manutenção | Baixa | vários | Números mágicos (alíquotas, faixas, cupons) e índices de tupla (`p[3]`, `cli[4]`) |
-| D19 | Manutenção | Baixa | 177–186 | Arquivos abertos sem `with` (vazamento de recurso em exceção) |
+| D19 | Manutenção | Baixa | 178, 184 | Arquivos abertos sem `with` (vazamento de recurso em exceção) |
 | D20 | Testabilidade | Alta | — | Ausência total de testes automatizados |
