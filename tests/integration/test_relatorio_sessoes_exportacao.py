@@ -40,7 +40,7 @@ def test_exportacao_csv_sem_shell(loja_com_pedidos):
     assert loja_com_pedidos.exportar_pedidos_csv(saida) == 2
     linhas = list(csv.reader(io.StringIO(saida.getvalue())))
     assert linhas[0] == ["id", "cliente_id", "total", "status", "data"]
-    assert [l[:4] for l in linhas[1:]] == [
+    assert [lin[:4] for lin in linhas[1:]] == [
         ["1", "1", "230.0", "novo"],
         ["2", "2", "185.0", "novo"],
     ]
@@ -48,12 +48,12 @@ def test_exportacao_csv_sem_shell(loja_com_pedidos):
 
 def test_data_do_pedido_vem_do_relogio_injetado():
     instante = datetime(2024, 5, 17, 12, 0).timestamp()
-    with Loja(":memory:", relogio=lambda: instante) as l:
-        cid = l.cadastrar_cliente("Ana", "ana@x.com", "senha123")
-        pid = l.cadastrar_produto("Fone", 100.0, 5, "eletronico")
-        l.processar_pedido(cid, [(pid, 1)])
+    with Loja(":memory:", relogio=lambda: instante) as lj:
+        cid = lj.cadastrar_cliente("Ana", "ana@x.com", "senha123")
+        pid = lj.cadastrar_produto("Fone", 100.0, 5, "eletronico")
+        lj.processar_pedido(cid, [(pid, 1)])
         saida = io.StringIO()
-        l.exportar_pedidos_csv(saida)
+        lj.exportar_pedidos_csv(saida)
     linhas = list(csv.reader(io.StringIO(saida.getvalue())))
     assert linhas[1][4] == "2024-05-17"
 
@@ -76,15 +76,15 @@ def test_token_nao_fica_armazenado_em_claro(loja):
 
 def test_sessao_expira():
     agora = [1000.0]
-    with Loja(":memory:", relogio=lambda: agora[0]) as l:
-        cid = l.cadastrar_cliente("Ana", "ana@x.com", "senha123")
-        token = l.criar_sessao(cid, ttl=60)
+    with Loja(":memory:", relogio=lambda: agora[0]) as lj:
+        cid = lj.cadastrar_cliente("Ana", "ana@x.com", "senha123")
+        token = lj.criar_sessao(cid, ttl=60)
         agora[0] = 1059.0
-        assert l.validar_sessao(token) == cid
+        assert lj.validar_sessao(token) == cid
         agora[0] = 1060.0
-        assert l.validar_sessao(token) is None
+        assert lj.validar_sessao(token) is None
         agora[0] = 1000.0
-        assert l.validar_sessao(token) is None  # removida na expiracao
+        assert lj.validar_sessao(token) is None  # removida na expiracao
 
 
 def test_tokens_invalidos(loja):

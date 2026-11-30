@@ -1,0 +1,26 @@
+[project]
+name = "loja-refatorada"
+version = "1.0.0"
+description = "Benchmark N2: refatoração e testes de um sistema legado com Claude Haiku x Claude Sonnet"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "S", "C90"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "E402"]
+"benchmark/golden_master.py" = ["S105", "S106", "C901"]  # casos de teste como closures aninhadas
+"legacy/**" = ["ALL"]
+"ai_runs/**" = ["ALL"]

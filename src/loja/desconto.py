@@ -21,7 +21,8 @@ def _desconto_cupom(total, cupom):
     if cupom == CUPOM_FRETE_GRATIS:
         return 0
     if cupom.startswith(PREFIXO_PROMO):
-        sufixo = cupom[len(PREFIXO_PROMO):]
+        # [revisão humana] strip() preserva o legado: eval(" 10") aceitava espaços.
+        sufixo = cupom[len(PREFIXO_PROMO):].strip()
         if _PERCENTUAL_RE.fullmatch(sufixo):
             return total * float(sufixo) / 100
     return 0

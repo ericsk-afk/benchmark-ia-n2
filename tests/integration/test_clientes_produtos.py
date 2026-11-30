@@ -1,3 +1,4 @@
+import sqlite3
 import pytest
 
 from loja import ErroValidacao
@@ -156,7 +157,7 @@ def test_cadastro_produto_invalido(loja, kwargs):
 def test_context_manager_fecha_conexao():
     from loja import Loja
 
-    with Loja(":memory:") as l:
-        l.cadastrar_produto("X", 1.0, 1, "c")
-    with pytest.raises(Exception):
-        l.buscar_produtos("")
+    with Loja(":memory:") as instancia:
+        instancia.cadastrar_produto("X", 1.0, 1, "c")
+    with pytest.raises(sqlite3.ProgrammingError):  # [revisão humana] exceção específica
+        instancia.buscar_produtos("")

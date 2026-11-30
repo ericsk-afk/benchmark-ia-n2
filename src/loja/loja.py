@@ -119,8 +119,9 @@ class Loja:
         if not isinstance(termo, str):
             raise ErroValidacao("termo invalido")
         clausula = _montar_ordem(ordem)  # somente constantes da whitelist
+        # [revisão humana] S608 é falso positivo: `clausula` só contém constantes da whitelist.
         sql = (
-            f"SELECT {_COLUNAS_PRODUTO} FROM produtos "
+            f"SELECT {_COLUNAS_PRODUTO} FROM produtos "  # noqa: S608
             f"WHERE nome LIKE ? ESCAPE '\\' ORDER BY {clausula}"
         )
         return self._conn.execute(sql, (f"%{_escapar_like(termo)}%",)).fetchall()
@@ -136,10 +137,16 @@ class Loja:
         except (ErroNegocio, ErroValidacao) as exc:
             self._conn.execute("ROLLBACK")
             return {"erro": str(exc)}
-        except sqlite3.Error:
+        except Exception:
+            # [revisão humana] a versão da IA só tratava sqlite3.Error: qualquer outra
+            # exceção deixava a transação aberta e todos os pedidos seguintes falhavam
+            # com "cannot start a transaction within a transaction".
             self._conn.execute("ROLLBACK")
             logger.exception("falha ao processar pedido")
             return {"erro": "erro interno"}
+        except BaseException:
+            self._conn.execute("ROLLBACK")
+            raise
 
     def _executar_pedido(self, cliente_id, itens, cupom, expresso):
         cliente = self._conn.execute(
