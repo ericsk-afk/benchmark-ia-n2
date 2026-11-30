@@ -1,0 +1,31 @@
+# Controle negativo do golden master (mutações: TARIFA_SP 10->11; backdoor admin reinserido)
+Equivalência: 289/299   Segurança: 6/7
+  [EQ] FALHA frete SP 0.5 100 False | legado: 10 | ref: 11
+  [EQ] FALHA frete SP 0.5 100 True | legado: 15.0 | ref: 16.5
+  [EQ] FALHA frete SP 0.5 300 False | legado: 10 | ref: 11
+  [EQ] FALHA frete SP 0.5 300 True | legado: 15.0 | ref: 16.5
+  [EQ] FALHA frete SP 1 100 False | legado: 10 | ref: 11
+  [EQ] FALHA frete SP 1 100 True | legado: 15.0 | ref: 16.5
+  [EQ] FALHA frete SP 1 300 False | legado: 10 | ref: 11
+  [EQ] FALHA frete SP 1 300 True | legado: 15.0 | ref: 16.5
+  [EQ] FALHA pedido #1 (1,) None | legado: {'pedido_id': 1, 'subtotal': 89.9, 'impostos': 0, 'desconto': 0, 'frete': 10, 'total': 99.9} | ref: {'pedido_id': 1, 'subtotal': 89.9, 'impostos': 0.0, 'desconto': 0.0, 'frete': 11, 'total': 100.9}
+  [EQ] FALHA relatorio | legado: {'pedidos': 10, 'faturamento': 10878.69, 'ticket_medio': 1087.87} | ref: {'pedidos': 10, 'faturamento': 10879.69, 'ticket_medio': 1087.97}
+  [SEG] OK  SQLi no login bloqueada -> None
+  [SEG] FALHA backdoor admin removido -> 0
+  [SEG] OK  eval em cupom removido -> 0
+  [SEG] OK  SQLi no ORDER BY bloqueada -> rejeitado (ErroValidacao)
+  [SEG] OK  nome com apóstrofo aceito -> 6
+  [SEG] OK  bug estoque exato corrigido -> {'pedido_id': 1, 'subtotal': 395.0, 'impostos': 39.5, 'desconto': 0.0, 'frete': 0, 'total': 434.5}
+  [SEG] OK  pedido com falha não altera estoque -> estoque livro=50
+
+# Controle negativo da cobertura (Haiku, só tests/unit/test_frete.py)
+Arquivo                                           Linhas  Cobertas       %  Faltando
+src/loja/__init__.py                                   5         5   100.0  
+src/loja/banco.py                                      9         4    44.4  30,31,32,33,34
+src/loja/desconto.py                                  30         7    23.3  11,12,13,17,18,19,20,21,22,23,24,25,26,27,28...
+src/loja/frete.py                                     33        33   100.0  
+src/loja/impostos.py                                  10         8    80.0  12,16
+src/loja/seguranca.py                                 23         9    39.1  13,14,15,16,17,22,23,24,25,26,27,29,30,31
+src/loja/servico.py                                  138        36    26.1  33,37,42,45,48,51,54,55,56,58,62,63,64,65,66...
+src/loja/sessao.py                                     8         0     0.0  1,6,9,10,11,14,15,16
+TOTAL                                                256       102    39.8

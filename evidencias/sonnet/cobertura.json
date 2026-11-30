@@ -1,0 +1,69 @@
+{
+  "arquivos": {
+    "src/loja/__init__.py": {
+      "linhas": 6,
+      "cobertas": 6,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/banco.py": {
+      "linhas": 9,
+      "cobertas": 9,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/desconto.py": {
+      "linhas": 24,
+      "cobertas": 24,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/erros.py": {
+      "linhas": 5,
+      "cobertas": 5,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/frete.py": {
+      "linhas": 38,
+      "cobertas": 38,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/impostos.py": {
+      "linhas": 5,
+      "cobertas": 5,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/loja.py": {
+      "linhas": 191,
+      "cobertas": 191,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/precificacao.py": {
+      "linhas": 33,
+      "cobertas": 33,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/seguranca.py": {
+      "linhas": 32,
+      "cobertas": 32,
+      "percentual": 100.0,
+      "faltando": []
+    },
+    "src/loja/validacao.py": {
+      "linhas": 50,
+      "cobertas": 50,
+      "percentual": 100.0,
+      "faltando": []
+    }
+  },
+  "total": {
+    "linhas": 393,
+    "cobertas": 393,
+    "percentual": 100.0
+  }
+}

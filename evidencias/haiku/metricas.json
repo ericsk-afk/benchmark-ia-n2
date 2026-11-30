@@ -1,0 +1,145 @@
+[
+  {
+    "alvo": "/home/claude/n2/ai_runs/haiku/src/loja",
+    "loc": 313,
+    "funcoes": 26,
+    "cc_max": 7,
+    "cc_media": 2.27,
+    "cc_total": 59,
+    "funcoes_cc_maior_10": 0,
+    "seguranca_total": 0,
+    "seguranca_por_regra": {},
+    "complexidade": [
+      {
+        "funcao": "calcular_frete",
+        "cc": 7,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_calcular_e_gravar",
+        "cc": 7,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "_desconto_cupom",
+        "cc": 6,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "aplicar_desconto",
+        "cc": 4,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "verificar_senha",
+        "cc": 3,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "login",
+        "cc": 3,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "processar_pedido",
+        "cc": 3,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "_processar_pedido",
+        "cc": 3,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "conectar",
+        "cc": 2,
+        "arquivo": "banco.py"
+      },
+      {
+        "funcao": "_percentual",
+        "cc": 2,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "hash_senha",
+        "cc": 2,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "cadastrar_produto",
+        "cc": 2,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "buscar_produtos",
+        "cc": 2,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "aliquota",
+        "cc": 1,
+        "arquivo": "impostos.py"
+      },
+      {
+        "funcao": "calcular_imposto",
+        "cc": 1,
+        "arquivo": "impostos.py"
+      },
+      {
+        "funcao": "_escapar_like",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "_quantidade_valida",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "__init__",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "fechar",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "__enter__",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "__exit__",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "cadastrar_cliente",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "relatorio_vendas",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "exportar_pedidos_csv",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "salvar_sessao",
+        "cc": 1,
+        "arquivo": "sessao.py"
+      },
+      {
+        "funcao": "carregar_sessao",
+        "cc": 1,
+        "arquivo": "sessao.py"
+      }
+    ]
+  }
+]

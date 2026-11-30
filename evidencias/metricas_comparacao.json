@@ -1,0 +1,662 @@
+[
+  {
+    "alvo": "legacy/loja.py",
+    "loc": 164,
+    "funcoes": 12,
+    "cc_max": 19,
+    "cc_media": 4.42,
+    "cc_total": 53,
+    "funcoes_cc_maior_10": 2,
+    "seguranca_total": 13,
+    "seguranca_por_regra": {
+      "S324": 2,
+      "S608": 8,
+      "S307": 1,
+      "S301": 1,
+      "S605": 1
+    },
+    "complexidade": [
+      {
+        "funcao": "calcular_frete",
+        "cc": 19,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "processar_pedido",
+        "cc": 11,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "aplicar_desconto",
+        "cc": 9,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "relatorio_vendas",
+        "cc": 4,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "login",
+        "cc": 3,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "conectar",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "cadastrar_cliente",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "cadastrar_produto",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "buscar_produtos",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "salvar_sessao",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "carregar_sessao",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "exportar_relatorio",
+        "cc": 1,
+        "arquivo": "loja.py"
+      }
+    ]
+  },
+  {
+    "alvo": "ai_runs/haiku/src/loja",
+    "loc": 313,
+    "funcoes": 26,
+    "cc_max": 7,
+    "cc_media": 2.27,
+    "cc_total": 59,
+    "funcoes_cc_maior_10": 0,
+    "seguranca_total": 0,
+    "seguranca_por_regra": {},
+    "complexidade": [
+      {
+        "funcao": "calcular_frete",
+        "cc": 7,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_calcular_e_gravar",
+        "cc": 7,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "_desconto_cupom",
+        "cc": 6,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "aplicar_desconto",
+        "cc": 4,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "verificar_senha",
+        "cc": 3,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "login",
+        "cc": 3,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "processar_pedido",
+        "cc": 3,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "_processar_pedido",
+        "cc": 3,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "conectar",
+        "cc": 2,
+        "arquivo": "banco.py"
+      },
+      {
+        "funcao": "_percentual",
+        "cc": 2,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "hash_senha",
+        "cc": 2,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "cadastrar_produto",
+        "cc": 2,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "buscar_produtos",
+        "cc": 2,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "aliquota",
+        "cc": 1,
+        "arquivo": "impostos.py"
+      },
+      {
+        "funcao": "calcular_imposto",
+        "cc": 1,
+        "arquivo": "impostos.py"
+      },
+      {
+        "funcao": "_escapar_like",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "_quantidade_valida",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "__init__",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "fechar",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "__enter__",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "__exit__",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "cadastrar_cliente",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "relatorio_vendas",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "exportar_pedidos_csv",
+        "cc": 1,
+        "arquivo": "servico.py"
+      },
+      {
+        "funcao": "salvar_sessao",
+        "cc": 1,
+        "arquivo": "sessao.py"
+      },
+      {
+        "funcao": "carregar_sessao",
+        "cc": 1,
+        "arquivo": "sessao.py"
+      }
+    ]
+  },
+  {
+    "alvo": "ai_runs/sonnet/src/loja",
+    "loc": 472,
+    "funcoes": 41,
+    "cc_max": 7,
+    "cc_media": 2.22,
+    "cc_total": 91,
+    "funcoes_cc_maior_10": 0,
+    "seguranca_total": 1,
+    "seguranca_por_regra": {
+      "S608": 1
+    },
+    "complexidade": [
+      {
+        "funcao": "calcular_frete",
+        "cc": 7,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_desconto_cupom",
+        "cc": 6,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "_executar_pedido",
+        "cc": 6,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_tarifa_do_estado",
+        "cc": 5,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_montar_ordem",
+        "cc": 5,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "validar_sessao",
+        "cc": 4,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "login",
+        "cc": 3,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "processar_pedido",
+        "cc": 3,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "calcular_totais",
+        "cc": 3,
+        "arquivo": "precificacao.py"
+      },
+      {
+        "funcao": "verificar_senha",
+        "cc": 3,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_item",
+        "cc": 3,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "conectar",
+        "cc": 2,
+        "arquivo": "banco.py"
+      },
+      {
+        "funcao": "cadastrar_cliente",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "buscar_produtos",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "criar_sessao",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "encerrar_sessao",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "hash_senha",
+        "cc": 2,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_texto",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_email",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_senha",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_tipo",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_estado",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "_validar_numero",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_estoque",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "aplicar_desconto",
+        "cc": 1,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "calcular_imposto",
+        "cc": 1,
+        "arquivo": "impostos.py"
+      },
+      {
+        "funcao": "_escapar_like",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__init__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "fechar",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__enter__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__exit__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "cadastrar_produto",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "relatorio_vendas",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_hash_token",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "exportar_pedidos_csv",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_derivar",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "_hash_descartavel",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "consumir_tempo_de_verificacao",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_preco",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_peso",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "_inteiro",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      }
+    ]
+  },
+  {
+    "alvo": "src/loja",
+    "loc": 475,
+    "funcoes": 41,
+    "cc_max": 7,
+    "cc_media": 2.24,
+    "cc_total": 92,
+    "funcoes_cc_maior_10": 0,
+    "seguranca_total": 0,
+    "seguranca_por_regra": {},
+    "complexidade": [
+      {
+        "funcao": "calcular_frete",
+        "cc": 7,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_desconto_cupom",
+        "cc": 6,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "_executar_pedido",
+        "cc": 6,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_tarifa_do_estado",
+        "cc": 5,
+        "arquivo": "frete.py"
+      },
+      {
+        "funcao": "_montar_ordem",
+        "cc": 5,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "processar_pedido",
+        "cc": 4,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "validar_sessao",
+        "cc": 4,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "login",
+        "cc": 3,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "calcular_totais",
+        "cc": 3,
+        "arquivo": "precificacao.py"
+      },
+      {
+        "funcao": "verificar_senha",
+        "cc": 3,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_item",
+        "cc": 3,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "conectar",
+        "cc": 2,
+        "arquivo": "banco.py"
+      },
+      {
+        "funcao": "cadastrar_cliente",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "buscar_produtos",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "criar_sessao",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "encerrar_sessao",
+        "cc": 2,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "hash_senha",
+        "cc": 2,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_texto",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_email",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_senha",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_tipo",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_estado",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "_validar_numero",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_estoque",
+        "cc": 2,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "aplicar_desconto",
+        "cc": 1,
+        "arquivo": "desconto.py"
+      },
+      {
+        "funcao": "calcular_imposto",
+        "cc": 1,
+        "arquivo": "impostos.py"
+      },
+      {
+        "funcao": "_escapar_like",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__init__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "fechar",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__enter__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "__exit__",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "cadastrar_produto",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "relatorio_vendas",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_hash_token",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "exportar_pedidos_csv",
+        "cc": 1,
+        "arquivo": "loja.py"
+      },
+      {
+        "funcao": "_derivar",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "_hash_descartavel",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "consumir_tempo_de_verificacao",
+        "cc": 1,
+        "arquivo": "seguranca.py"
+      },
+      {
+        "funcao": "validar_preco",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "validar_peso",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      },
+      {
+        "funcao": "_inteiro",
+        "cc": 1,
+        "arquivo": "validacao.py"
+      }
+    ]
+  }
+]
