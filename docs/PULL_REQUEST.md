@@ -30,7 +30,3 @@ python benchmark/avaliar.py ai_runs/haiku ai_runs/sonnet .
 ruff check .
 ```
 Evidências: `evidencias/` · Comparativo das IAs: `README.md` §8 · Revisão: `evidencias/revisao_humana.md`
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-https://claude.ai/code/session_01E6wDdvYTVtryrcgdaZaGtY
